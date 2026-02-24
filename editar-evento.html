@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="wrapper">
+<header class="header">
+  <a href="perfil-promotor.html" class="logo-container">
+    <img src="logo.png" alt="Logo GH" class="logo">
+    <h1>GameHub Admin</h1>
+  </a>
+  <h1>Editar Evento</h1>
+  <nav>
+    <a href="perfil-promotor.html">Inicio</a>
+    <a href="buscar-evento.html">Buscar</a>
+    <a href="listado-evento.html">Mis eventos</a>
+    <a href="perfil-promotor.html">Perfil Administrador</a>
+    <a href="login.html">Logout</a>
+  </nav>
+</header>
+
+<main>
+  <section>
+    <h2>Editar los datos del evento</h2>
+
+    <form id="formEditarEvento" action="detalle-evento.html" method="get">
+
+      <label for="nome">Nombre del evento</label>
+      <input type="text" id="nome" name="nome" required maxlength="60"
+             value="Festival de Invierno">
+
+      <label for="categoria">Categoria</label><br>
+      <select id="categoria" name="categoria" required>
+        <option value="">Seleciones</option>
+        <option value="musica" selected>Música</option>
+        <option value="desporte">Derporte</option>
+        <option value="teatro">Teatro</option>
+        <option value="tecnologia">Tecnologia</option>
+        <option value="conferencia">Conferencia</option>
+        <option value="otros">Otros</option>
+      </select>
+
+      <label for="data">Data</label>
+      <input type="date" id="data" name="data" required value="2026-02-10">
+
+      <label for="hora">Hora</label>
+      <input type="time" id="hora" name="hora" required value="20:30">
+
+      <label for="local">Local</label>
+      <input type="text" id="local" name="local" required maxlength="80"
+             value="Barcelona, Palau Sant Jordi">
+
+      <label for="descricao">Descripción</label>
+      <textarea id="descricao" name="descricao" rows="5" required maxlength="500">Evento de musica con varios Grupos.</textarea>
+
+      <label for="imgUrl">URL de imagen del evento</label>
+      <input type="url" id="imgUrl" name="imgUrl" placeholder="https://..." maxlength="300">
+
+      <br><br>
+      
+      <button type="submit">Guardar Cambios</button>
+      <a href="perfil-promotor.html" class="btn">Volver</a>
+
+    </form>
+  </section>
+</main>
+  </div>
+</body>
+</html>

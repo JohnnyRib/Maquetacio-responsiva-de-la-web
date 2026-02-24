@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscar Eventos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+      <div class="wrapper">
+
+<header class="header">
+<a href="home-logado.html" class="logo-container">
+  <img src="logo.png" alt="Logo GH" class="logo">
+  <h1>GameHub</h1>
+</a>
+  <nav>
+    <a href="home-logado.html">Inicio</a>
+    <a href="buscar-evento.html">Buscar</a>
+    <a href="listado-evento.html">Listado</a>
+    <a href="perfil-usuario.html">Mi perfil</a>
+    <a href="login.html">Logout</a>
+  </nav>
+</header>
+
+<main>
+  <section>
+    <h2>Formulario de búsqueda</h2>
+
+    <form action="listado-evento.html" method="get" class="form-busqueda">
+
+      <label for="nombreEvento">Nombre del evento</label>
+      <input type="text" id="nombreEvento" name="nombre"  placeholder="Ej.: Festival de Invierno" maxlength="60">
+<br><br>
+      <label for="categoria">Categoría</label>
+      <select id="categoria" name="categoria">
+        <option value="">Todas</option>
+        <option value="musica">Música</option>
+        <option value="deporte">Deporte</option>
+        <option value="teatro">Teatro</option>
+        <option value="tecnologia">Tecnología</option>
+      </select>
+<br><br>
+      <label for="fecha">Fecha (opcional)</label>
+      <input type="date" id="fecha" name="fecha">
+<br><br>
+      <button type="submit">Buscar</button>
+      <a href="index.html" class="btn">Home</a>
+
+    </form>
+  </section>
+</main>
+      </div>
+</body>
+</html>

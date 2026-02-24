@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+      <div class="wrapper">
+
+
+<header class="header">
+  <a href="perfil-promotor.html" class="logo-container">
+    <img src="logo.png" alt="Logo GH" class="logo">
+    <h1>GameHub Admin</h1>
+  </a>
+  <h1>Cancelar Evento</h1>
+  <nav>
+    <a href="index.html">Inicio</a><br>
+    <a href="perfil-promotor.html">Perfil del Administrador</a><br>
+    <a href="listado-evento.html">Mis Eventos</a><br>
+    <a href="login.html">Logout</a>
+  </nav>
+</header>
+
+<main>
+  <section>
+    <h2>Confirmación</h2>
+
+    <p><strong>Evento:</strong> Festival de Invierno</p>
+    <p>¿Estás seguro de que deseas cancelar este evento?</p>
+
+    <form action="listado-evento.html" method="get">
+      <fieldset>
+        <legend>Confirmación</legend>
+
+        <label>
+          <input type="radio" name="confirmacion" value="si" required>
+          Sí, quiero cancelar
+        </label>
+
+        <label>
+          <input type="radio" name="confirmacion" value="no" required>
+          No, mantener evento
+        </label>
+      </fieldset>
+<br>
+      <button type="submit">Confirmar</button>
+
+      <a href="perfil-promotor.html" class="btn">Volver</a>
+    </form>
+
+  </section>
+</main>
+
+      </div>
+
+</body>
+</html>
